@@ -3,8 +3,8 @@
 **Not too sweet, just right.**
 
 <p>
-  <img src="images/cookies-2.jpg" width="49%">
-  <img src="images/cookies-1.jpg" width="49%">
+  <img src="images/cookies-2.jpg" alt="A plate of oat cookies with nuts and chocolate on a Christmas table" width="49%">
+  <img src="images/cookies-1.jpg" alt="Freshly baked oat cookies with chocolate and walnuts on baking paper" width="49%">
 </p>
 
 ## Recipe on request
