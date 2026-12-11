@@ -101,8 +101,9 @@ No oats or dried fruit? Use 120 g (4¼ oz, about 1 cup) of granola instead. I on
 
 Your version could be the next one.
 Fork the repo and bake your own variation. Share it back, or just keep it as your family recipe.
+If you post your version somewhere, a link back to this repo would make my day.
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[CC0 1.0](LICENSE). Use it, change it, share it. No credit needed.
+[CC0 1.0](LICENSE). Use it, change it, share it. No credit required, but always appreciated.
