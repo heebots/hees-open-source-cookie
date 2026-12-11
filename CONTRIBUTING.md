@@ -4,8 +4,7 @@ Thanks for stopping by! 🍪
 
 ## The one rule
 
-Not too sweet, just right.
-If you have an idea that makes these cookies better without adding more sugar, I'd love to hear it.
+Make good tasting cookies!
 
 ## What you can share
 
@@ -17,11 +16,13 @@ If you have an idea that makes these cookies better without adding more sugar, I
 ## How to share
 
 1. Fork this repo.
-2. Make your changes.
-3. Open a pull request, or just open an issue if that's easier.
+2. Make it your own. Change the recipe, rename it, add your photos.
+3. Open an issue with a link to your fork and tell me how it turned out. I'd love to see it.
+
+Found a typo or something unclear in the main recipe? A pull request is welcome for that.
 
 Please tell me how your batch turned out: your oven, the temperature and time, and what changed in the taste or texture. A photo is always welcome.
 
-When you can, write the amounts in grams.
+If you can, write the amounts in more than one unit (grams, ounces or US cups) so bakers everywhere can follow along.
 
 Anything you contribute will be shared under the same CC0 1.0 license as the rest of the repo.
