@@ -95,7 +95,7 @@ Rolled oats are also called old-fashioned or porridge oats, and quick oats work 
 Walnuts, pecans, macadamias, hazelnuts and almonds are all good.
 No chocolate chips? Chop up a chocolate bar. Dark chocolate keeps it less sweet. If you leave out the chocolate altogether, use 120 g (4¼ oz, a generous ½ cup) of sugar instead.
 Any dried fruit is fine. Cut big ones like apricots or dates into small pieces.
-No oats or dried fruit? Use 120 g (4¼ oz, about 1 cup) of granola instead. I once used a granola cereal at my uncle's place in Australia and nobody noticed.
+No oats or dried fruit? Use 120 g (4¼ oz, about 1 cup) of granola instead. I once used granola cereal at my uncle's place in Australia and still got compliments.
 
 ## Fork it 🍴
 
