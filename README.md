@@ -1,6 +1,6 @@
 # 🍪 Hee's Open Source Cookie
 
-**Not too sweet, just right.**
+**Real cookies. Not too sweet, they are just right.**
 
 <p>
   <img src="images/cookies-2.jpg" alt="A plate of oat cookies with nuts and chocolate on a Christmas table" width="49%">
