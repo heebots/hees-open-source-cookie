@@ -88,14 +88,7 @@ US cups are 240 ml. Australian cups (250 ml) are close enough.
 
 The beauty of this recipe is that you can throw in alternatives and the cookies still come out great.
 
-White, brown or raw sugar all work. Don't use powdered (icing) sugar, and skip liquid sweeteners like honey or maple syrup.
-Any wheat flour is fine: all-purpose, plain, bread, whole wheat, or a mix. I've mixed plain and whole wheat flour and it was great. With self-raising flour, leave out the baking powder.
-If your butter is salted, leave out the salt. If your nuts are salted, use half the salt.
-Rolled oats are also called old-fashioned or porridge oats, and quick oats work too. Steel-cut oats don't, because they stay hard.
-Walnuts, pecans, macadamias, hazelnuts and almonds are all good.
-No chocolate chips? Chop up a chocolate bar. Dark chocolate keeps it less sweet. If you leave out the chocolate altogether, use 120 g (4¼ oz, a generous ½ cup) of sugar instead.
-Any dried fruit is fine. Cut big ones like apricots or dates into small pieces.
-No oats or dried fruit? Use 120 g (4¼ oz, about 1 cup) of granola instead. I once used granola cereal at my uncle's place in Australia and still got compliments.
+White, brown or raw sugar all work. Don't use powdered (icing) sugar, and skip liquid sweeteners like honey or maple syrup. Any wheat flour is fine: all-purpose, plain, bread, whole wheat, or a mix. I've mixed plain and whole wheat flour and it was great. With self-raising flour, leave out the baking powder. If your butter is salted, leave out the salt. If your nuts are salted, use half the salt. Rolled oats are also called old-fashioned or porridge oats, and quick oats work too. Steel-cut oats don't, because they stay hard. No oats at all? Add 30 g (1 oz, ¼ cup) more flour and 30 g (1 oz, ¼ cup) more nuts. Walnuts, pecans, macadamias, hazelnuts and almonds are all good. No chocolate chips? Chop up a chocolate bar. Dark chocolate keeps it less sweet. If you leave out the chocolate altogether, use 120 g (4¼ oz, a generous ½ cup) of sugar instead. Any dried fruit is fine. Cut big ones like apricots or dates into small pieces. No oats or dried fruit? Use 120 g (4¼ oz, about 1 cup) of granola instead. I once used a granola cereal at my uncle's place in Australia and still got compliments.
 
 ## Fork it 🍴
 
