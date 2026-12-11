@@ -21,7 +21,7 @@ Bake it, change it, fork it. If you come up with your own version, put your name
 
 ## What kind of cookie is it?
 
-A thick oat cookie packed with nuts, chocolate and a little dried fruit.
+A thick cookie packed with nuts, chocolate and a little dried fruit.
 It started out inspired by Levain's thick cookies, but it has about half the sugar-to-flour ratio of a classic American chocolate chip cookie.
 So it ended up somewhere between an oatmeal cookie and a British or Australian rock cake.
 It's crisp on the outside and soft in the middle. I like it with coffee.
