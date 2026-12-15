@@ -48,8 +48,8 @@ Let everything sit at room temperature, then put it all in one bowl in the order
 |---|---|
 | Oven | 180°C / 160°C fan / 350°F / Gas mark 4 |
 | Time | About 30 min: 10 min to mix and shape, 18 min to bake. Plus 1–2 hours to bring the ingredients to room temperature. |
-| Dough ball | 50–60 g (about 2 oz), a little bigger than a golf ball |
-| Yield | 12–14 cookies |
+| Dough ball | 70 g (about 2½ oz), a little bigger than a golf ball |
+| Yield | 10 cookies |
 
 ## Ingredients (in this order)
 
