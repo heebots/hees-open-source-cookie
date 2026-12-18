@@ -22,7 +22,7 @@ Bake it, change it, fork it. If you come up with your own version, put your name
 
 ## What kind of cookie is it?
 
-A thick cookie packed with nuts, chocolate and a little dried fruit.
+A thick cookie packed with nuts, chocolate and some dried fruit.
 It started out inspired by Levain's thick cookies, but it has about half the sugar-to-flour ratio of a classic American chocolate chip cookie.
 So it ended up somewhere between an oatmeal cookie and a British or Australian rock cake.
 It's crisp on the outside and soft in the middle. I like it with coffee.
@@ -48,7 +48,7 @@ Let everything sit at room temperature, then put it all in one bowl in the order
 |---|---|
 | Oven | 180°C / 160°C fan / 350°F / Gas mark 4 |
 | Time | About 30 min: 10 min to mix and shape, 18 min to bake. Plus 1–2 hours to bring the ingredients to room temperature. |
-| Dough ball | 70 g (about 2½ oz), about the size of an egg |
+| Dough ball | 80 g (about 2¾ oz), a little bigger than an egg |
 | Yield | 10 cookies |
 
 ## Ingredients (in this order)
@@ -69,9 +69,9 @@ Pick one column: metric, ounces or US cups. The small amounts are in teaspoons f
 | 7 | Baking powder | 1 tsp | 1 tsp | 1 tsp |
 | 8 | Flour | 200 g | 7 oz | 1⅔ cups, spooned & leveled |
 | 9 | Rolled oats | 60 g | 2 oz | ⅔ cup |
-| 10 | Chopped nuts | 90 g | 3¼ oz | ¾ cup |
+| 10 | Chopped nuts | 150 g | 5¼ oz | 1¼ cups |
 | 11 | Chocolate chips | 60 g | 2 oz | ⅓ cup |
-| 12 | Dried fruit | 30 g | 1 oz | ¼ cup |
+| 12 | Dried fruit | 60 g | 2 oz | ½ cup |
 
 US cups are 240 ml. Australian cups (250 ml) are close enough.
 
@@ -89,7 +89,7 @@ US cups are 240 ml. Australian cups (250 ml) are close enough.
 
 The beauty of this recipe is that you can throw in alternatives and the cookies still come out great.
 
-White, brown or raw sugar all work. Don't use powdered (icing) sugar, and skip liquid sweeteners like honey or maple syrup. Any wheat flour is fine: all-purpose, plain, bread, whole wheat, or a mix. I've mixed plain and whole wheat flour and it was great. With self-raising flour, leave out the baking powder. If your butter is salted, leave out the salt. If your nuts are salted, use half the salt. Rolled oats are also called old-fashioned or porridge oats, and quick oats work too. Steel-cut oats don't, because they stay hard. No oats at all? Add 30 g (1 oz, ¼ cup) more flour and 30 g (1 oz, ¼ cup) more nuts. Walnuts, pecans, macadamias, hazelnuts and almonds are all good. No chocolate chips? Chop up a chocolate bar. Dark chocolate keeps it less sweet. If you leave out the chocolate altogether, use 120 g (4¼ oz, a generous ½ cup) of sugar instead. Any dried fruit is fine. Cut big ones like apricots or dates into small pieces. No oats or dried fruit? Use 120 g (4¼ oz, about 1 cup) of granola instead. I once used granola cereal at my uncle's place in Australia and still got compliments.
+White, brown or raw sugar all work. Don't use powdered (icing) sugar, and skip liquid sweeteners like honey or maple syrup. Any wheat flour is fine: all-purpose, plain, bread, whole wheat, or a mix. I've mixed plain and whole wheat flour and it was great. With self-raising flour, leave out the baking powder. If your butter is salted, leave out the salt. If your nuts are salted, use half the salt. Rolled oats are also called old-fashioned or porridge oats, and quick oats work too. Steel-cut oats don't, because they stay hard. No oats at all? Add 30 g (1 oz, ¼ cup) more flour and 30 g (1 oz, ¼ cup) more nuts. Walnuts, pecans, macadamias, hazelnuts and almonds are all good. No chocolate chips? Chop up a chocolate bar. Dark chocolate keeps it less sweet. If you leave out the chocolate altogether, use 120 g (4¼ oz, a generous ½ cup) of sugar instead. Any dried fruit is fine. Cut big ones like apricots or dates into small pieces. No oats or dried fruit? 150 g (5¼ oz, about 1¼ cups) of granola instead. I once used granola cereal at my uncle's place in Australia and still got compliments.
 
 ## Fork it 🍴
 
